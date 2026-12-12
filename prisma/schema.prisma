@@ -91,3 +91,15 @@ model TasteRating {
 
   @@unique([familyId, titleId, mode])
 }
+
+// Failed passcode attempts, for rate limiting /api/auth/login. The client IP
+// is never stored: ipHash is SHA-256 of (SESSION_SECRET + ip). Rows older
+// than a day are deleted opportunistically by the login route.
+model LoginAttempt {
+  id        String   @id @default(cuid())
+  ipHash    String
+  createdAt DateTime @default(now())
+
+  @@index([ipHash, createdAt])
+  @@index([createdAt])
+}
