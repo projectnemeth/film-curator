@@ -1,6 +1,7 @@
 'use client'
 import { Suspense, useState, type FormEvent } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
+import { safeNextPath } from '@/lib/safeNext'
 
 function LoginForm() {
   const router = useRouter()
@@ -19,7 +20,7 @@ function LoginForm() {
       body: JSON.stringify({ passcode }),
     })
     if (res.ok) {
-      router.push(searchParams.get('next') || '/')
+      router.push(safeNextPath(searchParams.get('next'), window.location.origin))
     } else {
       const data = await res.json()
       setError(data.error || 'Incorrect passcode')
