@@ -614,6 +614,64 @@ const VERDICTS: Record<number, { flag: 'CLEAR' | 'EXCLUDED'; why: string }> = {
   522938: { flag: 'EXCLUDED', why: 'Rambo: Last Blood — trap kills staged as spectacle; the Equalizer lesson' },
   9718: { flag: 'EXCLUDED', why: 'Talladega Nights: The Ballad of Ricky Bobby — Jean Girard\'s sexuality and marriage are a running storyline' },
 
+  // ---- Reviewed 2026-12-14 (28 pending). ----
+  //
+  // Judged on the 2026-10-17 calibration. Three stay pending: Instant Family
+  // and Spotlight (single `lgbt` tag each; whether a support-group couple or
+  // two survivors' testimony clears the family's bar is their call, not
+  // mine), plus Send Help (a 2026 Raimi survival thriller I could not judge
+  // honestly) — all hidden until decided.
+
+  // Kept.
+  865: { flag: 'CLEAR', why: 'The Running Man (1987) — dystopian-contest threat; the Hunger Games / Death Race precedent, and the 2025 remake is already in the pool' },
+
+  // Excluded — sadistic predation.
+  1637705: { flag: 'EXCLUDED', why: '#Cult — slasher; an unknown 2026 title, excluded on when-in-doubt' },
+  913290: { flag: 'EXCLUDED', why: 'Barbarian — a captive-breeding predator in a basement; preying on the helpless is the premise' },
+  16938: { flag: 'EXCLUDED', why: 'Black Christmas (1974) — slasher' },
+  44214: { flag: 'EXCLUDED', why: 'Black Swan — psychological horror with self-mutilation, plus a same-sex sex scene' },
+  55846: { flag: 'EXCLUDED', why: 'Blitz — a serial killer targeting police; the co-lead\'s sexuality is a named part of his character' },
+  24: { flag: 'EXCLUDED', why: 'Kill Bill: Vol. 1 — the comatose-Bride rape setup and staged dismemberment; the Reservoir Dogs / Pulp Fiction precedent' },
+  393: { flag: 'EXCLUDED', why: 'Kill Bill: Vol. 2 — buried alive, an eye plucked out; same Tarantino precedent' },
+  432836: { flag: 'EXCLUDED', why: 'Memoir of a Murderer — a serial killer is the protagonist' },
+  249397: { flag: 'EXCLUDED', why: 'Nymphomaniac: Vol. II — explicit sex and sexual violence are the subject' },
+  581526: { flag: 'EXCLUDED', why: 'Deliver Us from Evil (2020) — organ-harvesting traffickers and a butcher-knife villain, and Yui is a trans woman with a storyline' },
+
+  // Excluded — occult, demonic and satanic material.
+  1291595: { flag: 'EXCLUDED', why: 'Insidious: Out of the Further — demonic; the family rated the Insidious films TOO_INAPPROPRIATE' },
+  1304313: { flag: 'EXCLUDED', why: 'Lee Cronin\'s The Mummy — possession and demon horror' },
+  1226578: { flag: 'EXCLUDED', why: 'Longlegs — satanic serial-killer horror; fails both halves of the rule' },
+  217787: { flag: 'EXCLUDED', why: 'Paranormal Whacktivity — demon parody; horror-adjacent comedy is out on the Zombieland precedent' },
+  6435: { flag: 'EXCLUDED', why: 'Practical Magic — witchcraft and a possession are the plot; the fantasy-magic line' },
+  1266127: { flag: 'EXCLUDED', why: 'Ready or Not: Here I Come — satanic cult sequel; Ready or Not is already excluded' },
+  1292695: { flag: 'EXCLUDED', why: 'They Will Kill You — satanic cult and gore' },
+
+  // Excluded — LGBTQ watchlist, central or a named storyline.
+  258480: { flag: 'EXCLUDED', why: 'Carol — central romance' },
+  152532: { flag: 'EXCLUDED', why: 'Dallas Buyers Club — Rayon is a central storyline; also sex scenes' },
+  1149504: { flag: 'EXCLUDED', why: 'Honey Don\'t! — the lead\'s lesbian relationships are the subject, with sex scenes' },
+  1422041: { flag: 'EXCLUDED', why: 'LA BOLA NEGRA — gay theme is the subject' },
+  1050035: { flag: 'EXCLUDED', why: 'Monster (2023) — the two boys\' relationship is the heart of the film' },
+  223702: { flag: 'EXCLUDED', why: 'Sausage Party — the lesbian taco storyline and the food orgy' },
+  1213: { flag: 'EXCLUDED', why: 'The Talented Mr. Ripley — Ripley\'s sexuality is central, and he murders' },
+
+  // sexNudity 6 after scripts/manual-batch-2026-12-14.ts — all sexual
+  // rather than incidental, so the Hit Man precedent, not Schindler's List.
+  484247: { flag: 'EXCLUDED', why: 'A Simple Favor — several sex scenes and an incest backstory' },
+  369885: { flag: 'EXCLUDED', why: 'Allied — the sandstorm car sex scene; the Munich reasoning' },
+  1620: { flag: 'EXCLUDED', why: 'Hitman (2007) — Kurylenko nudity in a sexualised scene' },
+  82633: { flag: 'EXCLUDED', why: 'Lawless — the nudity is a seduction scene; also a throat-slashing and implied castration' },
+  72105: { flag: 'EXCLUDED', why: 'Ted — sex-driven humour and prostitutes; Superbad and The Hangover are out at the same score' },
+  214756: { flag: 'EXCLUDED', why: 'Ted 2 — same as Ted' },
+  409: { flag: 'EXCLUDED', why: 'The English Patient — the affair is played through sex scenes with nudity' },
+  296099: { flag: 'EXCLUDED', why: 'Vacation (2015) — built on sexual gags; the 40-Year-Old Virgin reasoning' },
+
+  // Nominated while scoring (no keyword flag), excluded on existing precedent.
+  68735: { flag: 'EXCLUDED', why: 'Warcraft — Gul\'dan\'s fel magic draining captives\' lives is the engine of the plot; the Conan / Clash of the Titans fantasy-magic line' },
+  205584: { flag: 'EXCLUDED', why: 'Gods of Egypt — warring gods and underworld sorcery; Clash of the Titans precedent' },
+  10866: { flag: 'EXCLUDED', why: 'Joy Ride (2001) — a psychopathic trucker stalking and tormenting young travellers; the D-Tox / Disturbia stalker register' },
+  144336: { flag: 'EXCLUDED', why: 'Sabotage — agents found gutted and pinned to a ceiling; kills staged as gore spectacle, the Equalizer lesson' },
+
 }
 
 async function main() {
