@@ -672,6 +672,13 @@ const VERDICTS: Record<number, { flag: 'CLEAR' | 'EXCLUDED'; why: string }> = {
   10866: { flag: 'EXCLUDED', why: 'Joy Ride (2001) — a psychopathic trucker stalking and tormenting young travellers; the D-Tox / Disturbia stalker register' },
   144336: { flag: 'EXCLUDED', why: 'Sabotage — agents found gutted and pinned to a ceiling; kills staged as gore spectacle, the Equalizer lesson' },
 
+  // ---- Family decisions 2026-12-18 on two of the three left pending. ----
+  // Send Help stays pending: the family doesn't know it either.
+  491418: { flag: 'CLEAR', why: 'Instant Family — family decision 2026-12-18' },
+  // Not a content-rule call: the family has already seen it and doesn't want
+  // it recommended again. EXCLUDED is simply the switch that keeps it hidden.
+  314365: { flag: 'EXCLUDED', why: 'Spotlight — family decision 2026-12-18: already seen, not wanted again (not a content-rule exclusion)' },
+
 }
 
 async function main() {
